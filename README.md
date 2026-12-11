@@ -2,8 +2,6 @@
 
 I design algorithms at **Light Bridges**. My background is in computational astrophysics at the **Instituto de Astrofísica de Canarias**, where I worked with cosmological hydrodynamical simulations and deep learning to find out how dark matter is distributed inside galaxies.
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0a66c2?style=flat-square)](https://www.linkedin.com/in/jorgesarrato/)
-
 ![Python](https://img.shields.io/badge/Python-0d1117?style=flat-square&logo=python&logoColor=7fe8ff)
 ![PyTorch](https://img.shields.io/badge/PyTorch-0d1117?style=flat-square&logo=pytorch&logoColor=7fe8ff)
 ![CUDA](https://img.shields.io/badge/CUDA-0d1117?style=flat-square&logo=nvidia&logoColor=7fe8ff)
